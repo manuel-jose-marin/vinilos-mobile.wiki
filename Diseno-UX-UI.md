@@ -2,7 +2,7 @@
 
 Prototipo de media fidelidad (wireframe navegable) con las pantallas, componentes y transiciones de las 8 historias de usuario.
 
-**Enlace al prototipo:** https://stitch.withgoogle.com/preview/8794366402634156219?node-id=b97a48f045884702896735ef7fac2379
+**Enlace al prototipo:** https://stitch.withgoogle.com/preview/8794366402634156219?node-id=826fc561b2514af3b1626060245f6f66
 
 ## Pantallas por historia
 | Historia | Pantallas |

@@ -6,6 +6,7 @@
 **Asistentes:** Manuel José Marín, Miguel Rincón, Felipe Rojas
 **Ausente:** Alejandro Pulido, no pudo conectarse por motivos de fuerza mayor. Se le compartió el resumen de la reunión y las decisiones por Slack, y confirmó estar de acuerdo.
 
+### Evidencia
 <img width="700" alt="Reunión semana 1" src="https://github.com/user-attachments/assets/f7c2c05b-33c9-4dd2-a7c0-2e9cc7a94b70" />
 
 ### Temas tratados

@@ -6,8 +6,7 @@
 **Asistentes:** Manuel José Marín, Miguel Rincón, Felipe Rojas
 **Ausente:** Alejandro Pulido, no pudo conectarse por motivos de fuerza mayor. Se le compartió el resumen de la reunión y las decisiones por Slack, y confirmó estar de acuerdo.
 
-### Evidencia
-<img width="1554" height="896" alt="Screenshot 2026-10-09 at 5 13 53 PM" src="https://github.com/user-attachments/assets/f7c2c05b-33c9-4dd2-a7c0-2e9cc7a94b70" />
+<img width="700" alt="Reunión semana 1" src="https://github.com/user-attachments/assets/f7c2c05b-33c9-4dd2-a7c0-2e9cc7a94b70" />
 
 ### Temas tratados
 1. **Alcance del proyecto:** revisión del contexto de TSDC, las condiciones del producto (Android nativo en Kotlin consumiendo la API REST de BackVynils) y los entregables de cada iteración.

@@ -1,8 +1,9 @@
 # Diseño UX/UI
 
-Prototipo navegable de media fidelidad con las pantallas, componentes y transiciones de las 8 historias de usuario del MVP, construido en Google Stitch.
+Prototipo navegable de media fidelidad con las pantallas, componentes y transiciones de las 8 historias de usuario del MVP, construido en Google Stitch inicialmente, luego fue refinado y trasladado a la herramienta de diseño Penpot.
 
-### ▶️ [Abrir prototipo navegable](https://stitch.withgoogle.com/preview/8794366402634156219?node-id=826fc561b2514af3b1626060245f6f66)
+### ▶️ [Abrir prototipo navegable Stitch](https://stitch.withgoogle.com/preview/8794366402634156219?node-id=826fc561b2514af3b1626060245f6f66)
+### ▶️ [Abrir prototipo navegable Penpot](https://design.penpot.app/#/view?file-id=17193a1f-939a-80b5-8008-c515c098fe5d&page-id=17193a1f-939a-80b5-8008-c515c098fe5e&section=interactions&index=0&share-id=cd240047-b7fb-4186-98f1-b9598e3409a8)
 
 ---
 

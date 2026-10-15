@@ -58,7 +58,7 @@ Las tareas se repartieron de forma equilibrada por complejidad, combinando en ca
 **Asistentes:** Manuel José Marín, Miguel Rincón, Felipe Rojas, Alejandro Pulido
 
 ### Evidencia
-<img width="700" height="1068" alt="reunion_13_octubre" src="https://github.com/user-attachments/assets/892903d4-41c7-40c6-92a7-38a379de5bbb" />
+<img width="700" height="536" alt="reunion_13_octubre" src="https://github.com/user-attachments/assets/892903d4-41c7-40c6-92a7-38a379de5bbb" />
 
 ### Temas tratados
 1. **Revisión de entregables actuales y pendientes:** se verificó el estado de los elementos completados (repositorio, wiki, backlog, reglas de trabajo, contrato, acta de semana 1, prototipo de 8 pantallas por historia y issues). Se definieron las tareas pendientes para cerrar la fase: acta de la reunión actual, retrospectiva de las dos semanas, pulir el tablero de issues y aplicar posibles comentarios de la entrega.

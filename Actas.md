@@ -49,3 +49,39 @@ Las tareas se repartieron de forma equilibrada por complejidad, combinando en ca
 | Revisar las tareas asignadas en el tablero y reportar ajustes | Todos | 2026-10-12 |
 | Revisar el prototipo y proponer mejoras para la semana 2 | Todos | 2026-10-12 |
 | Leer la retroalimentación del equipo Uniandes y aplicar los cambios | Todos | 2026-10-14 |
+
+## Semana 2: Reunión de seguimiento de Inception
+
+**Fecha:** 2026-10-13 · **Hora:** 8:00 p. m. a 9:00 p. m. (hora Colombia) · **Medio:** Google Meet
+**Facilitador:** Manuel José Marín
+
+**Asistentes:** Manuel José Marín, Miguel Rincón, Felipe Rojas, Alejandro Pulido
+
+### Evidencia
+<img width="700" alt="Reunión seguimiento 13 oct" src="" />
+
+### Temas tratados
+1. **Revisión de entregables actuales y pendientes:** se verificó el estado de los elementos completados (repositorio, wiki, backlog, reglas de trabajo, contrato, acta de semana 1, prototipo de 8 pantallas por historia y issues). Se definieron las tareas pendientes para cerrar la fase: acta de la reunión actual, retrospectiva de las dos semanas, pulir el tablero de issues y aplicar posibles comentarios de la entrega.
+2. **Formato de la retrospectiva:** se aclaró que no se requiere un formato en video estricto, sino una página en la wiki donde el equipo reflexione sobre el sprint. Se acordó utilizar un tablero en Miro con plantilla de estrella de mar (*Starfish*).
+3. **Duda sobre coevaluación:** se conversó acerca de si se debían realizar coevaluaciones en esta fase de Inception, acordando dejar la consulta planteada en el canal general del curso.
+
+### Roles y responsabilidades asignadas para el cierre
+| Responsabilidad | Integrante asignado |
+|---|---|
+| Redactar el acta de la reunión | Miguel Rincón |
+| Crear el tablero de retrospectiva (Starfish) | Alejandro Pulido |
+| Pulir el tablero de issues y reglas de trabajo | Manuel José Marín |
+| Aplicar comentarios de entrega / ajustes en Penpot | Felipe Rojas |
+
+### Decisiones
+- Se distribuyeron las tareas pendientes para culminar formalmente la etapa de Inception y dejar todo documentado en la wiki y el repositorio.
+- Se aprobó el uso de un tablero con plantilla *Starfish* en Miro para la retrospectiva.
+
+### Compromisos
+| Tarea | Responsable | Fecha límite |
+|---|---|---|
+| Redactar y subir el acta de la reunión del 13 de octubre | Miguel Rincón | 2026-10-15 |
+| Crear y configurar el tablero de retrospectiva en Miro | Alejandro Pulido | 2026-10-18 |
+| Optimizar y pulir el tablero de issues | Manuel José Marín | 2026-10-18 |
+| Atender comentarios de la entrega y ajustar prototipo si aplica | Felipe Rojas | 2026-10-18 |
+| Leer la retroalimentación del equipo Uniandes y aplicar los cambios | Todos | 2026-10-18 |

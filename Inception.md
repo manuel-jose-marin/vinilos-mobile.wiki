@@ -18,6 +18,7 @@
 - [[Reglas de trabajo|Reglas-de-trabajo]]: acuerdos y metodología del equipo
 - [[Actas de reunión|Actas]]: evidencia de las reuniones de las semanas 1 y 2
 - [[Diseño UX/UI|Diseno-UX-UI]]: prototipo navegable de las 8 historias
+- [[Retrospectiva]]: tablero de la retrospectiva en Miro
 
 ## Gestión en GitHub
 - Tablero: GitHub Projects "Vinilos Mobile" con columnas TO-DO, Diseño, Implementación, Integración, Pruebas, Done

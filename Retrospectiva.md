@@ -5,6 +5,7 @@ Retrospectiva del equipo sobre las semanas 1 y 2 (Inception), hecha con la técn
 ### [Tablero de la retrospectiva en Miro](https://miro.com/app/board/uXjVEZuT0yc=/?share_link_id=727429191752)
  
 <img width="1035" alt="Tablero de la retrospectiva del Inception" src="https://github.com/user-attachments/assets/075bc688-1677-4d5b-a33a-b4b225df110a" />
+
 ## Comportamiento del equipo durante el Inception
  
 El equipo cumplió los objetivos del Inception: quedaron publicados el backlog con la estimación de las 8 historias, las reglas de trabajo y el contrato, las actas de las dos semanas, el tablero con los issues asignados a milestones y responsables, y el prototipo navegable de las 8 historias. Lo que mejor funcionó fue la comunicación síncrona: las reuniones fueron cortas y efectivas, y en ellas se revisó el avance de las tareas de forma periódica, se asignaron responsables claros y se repartió el trabajo pendiente. El equipo también incorporó los comentarios del equipo Uniandes y se apoyó en herramientas que ya conocía como alternativa para mejorar los resultados, como pasar el prototipo de Google Stitch a Penpot.

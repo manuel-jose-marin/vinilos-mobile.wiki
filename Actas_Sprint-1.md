@@ -7,7 +7,7 @@
 
 ### Evidencia
 
-<img width="700" alt="Reunión semana 3" src="URL_DE_TU_CAPTURA_DE_PANTALLA" />
+<img width="738" height="414" alt="reunion_equipo_semana3" src="https://github.com/user-attachments/assets/a7b78e42-12ad-43a7-80c6-97c2eca2f41f" />
 
 ### Temas tratados
 
